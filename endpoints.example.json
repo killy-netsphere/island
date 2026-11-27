@@ -1,0 +1,7 @@
+[
+  {"name": "GPU 1", "url": "http://localhost:8000/v1", "slots": 48},
+  {"name": "GPU 2", "url": "http://localhost:8001/v1", "slots": 48},
+  {"name": "laptop", "url": "http://192.168.1.20:11434/v1", "model": "qwen3:8b", "slots": 4, "effort": "off"},
+  {"name": "hosted", "url": "https://api.example.com/v1", "model": "some-model", "slots": 16,
+   "api_key_env": "EXAMPLE_API_KEY", "effort_as": "top", "max_tokens": 16000}
+]
